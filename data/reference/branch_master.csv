@@ -1,0 +1,13 @@
+branch_id,branch_name,state,depot_code
+B01,Ikeja,Lagos,DEP-IKE1
+B02,Apapa,Lagos,DEP-APA1
+B03,Garki,Abuja,DEP-GAR1
+B04,Port Harcourt,Rivers,DEP-POR1
+B05,Kano City,Kano,DEP-KAN1
+B06,Kaduna South,Kaduna,DEP-KAD1
+B07,Ibadan,Oyo,DEP-IBA1
+B08,Enugu,Enugu,DEP-ENU1
+B09,Warri,Delta,DEP-WAR1
+B10,Benin City,Edo,DEP-BEN1
+B11,Abeokuta,Ogun,DEP-ABE1
+B12,Onitsha,Anambra,DEP-ONI1
